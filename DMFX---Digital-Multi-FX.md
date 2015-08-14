@@ -1,5 +1,7 @@
 # DMFX-1 - Open Source Digital Multi-Effects guitar pedal
 
+Check [Rezzonics blog](http://rezzonics.blogspot.fr/2015/07/dmfx-1-open-source-digital-multi.html) for updates
+
 ## 1. Introduction
 
 Rezzonics© presents the most compact Digital Multi-Effects (FX) guitar pedal, completely open source, giving you the opportunity to create your own stereo effects or use a huge range of pre-programmed effects.
@@ -27,6 +29,7 @@ DMFX-1 main features:
 *     Compact size: 130 mm x 110 mm x 32 mm (W x D x H)
 
 DMFX system block diagram:
+
 ![DMFX system block diagram](http://1.bp.blogspot.com/-9mwKIzDR3U4/VZPlYjOPSRI/AAAAAAAAK8g/TJlJFEwXK0U/s640/DMFX-1_block%2Bdiagram.png)
 
 A **stand-alone** unit: just plug your guitar, your headphones and configure your desired effect easily via the navigator and LCD menus.
@@ -56,8 +59,16 @@ Several **assembly options** for low cost and high performance scalability.
 DMFX-1 is **low power**, it can be powered by batteries, external +9V DC-DC converter or USB port.
 
 DMFX-1 is **compact**: Main board + mezzanine board can be packed on a 148 mm x 100 mm x 24 mm enclosure (W x D x H)
-![](http://3.bp.blogspot.com/-tR2umim2w20/VaqIKDkOvWI/AAAAAAAAK88/FBFx95dCoPM/s640/DMFX1.1-boundbox.PNG)
-![](http://1.bp.blogspot.com/-NGkf3yvJc-w/VaqIL1EWItI/AAAAAAAAK9E/ImRHXk2WakQ/s640/DMFX1.1-boundbox2.PNG)
-![](http://3.bp.blogspot.com/-NyOlCXT0ePE/VaqINfb-65I/AAAAAAAAK9M/VeiXB1yOGDk/s640/DMFX1.1-boundbox4.PNG)
-![](http://1.bp.blogspot.com/-J2NsegzLfAI/VaqQTgI188I/AAAAAAAAK9o/klAz0f1YEdU/s640/g3096.png)
-![](http://2.bp.blogspot.com/-D4DFr0-4Dl8/VaqQnYZBEjI/AAAAAAAAK9s/sfP7klxKoUg/s640/g3046.png)
+![3D view of the 2 PCB DMFX guitar pedal](http://3.bp.blogspot.com/-tR2umim2w20/VaqIKDkOvWI/AAAAAAAAK88/FBFx95dCoPM/s640/DMFX1.1-boundbox.PNG)
+![3D view of the 2 PCB DMFX guitar pedal](http://1.bp.blogspot.com/-NGkf3yvJc-w/VaqIL1EWItI/AAAAAAAAK9E/ImRHXk2WakQ/s640/DMFX1.1-boundbox2.PNG)
+![3D view of the 2 PCB DMFX guitar pedal](http://3.bp.blogspot.com/-NyOlCXT0ePE/VaqINfb-65I/AAAAAAAAK9M/VeiXB1yOGDk/s640/DMFX1.1-boundbox4.PNG)
+
+_Compact size: 148 mm x 100 mm x 24 mm (W x D x H)_
+
+![3D view of the 2 PCB DMFX guitar pedal](http://1.bp.blogspot.com/-J2NsegzLfAI/VaqQTgI188I/AAAAAAAAK9o/klAz0f1YEdU/s640/g3096.png)
+
+3D view of the 2 PCB DMFX guitar pedal (image created with FreeCAD)
+
+![DMFX front view showing connecto](http://2.bp.blogspot.com/-D4DFr0-4Dl8/VaqQnYZBEjI/AAAAAAAAK9s/sfP7klxKoUg/s640/g3046.png)
+
+_DMFX front view showing connectors_
