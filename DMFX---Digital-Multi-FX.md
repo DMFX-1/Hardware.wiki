@@ -26,6 +26,9 @@ DMFX-1 main features:
 *     Foot switch input
 *     Compact size: 130 mm x 110 mm x 32 mm (W x D x H)
 
+DMFX system block diagram:
+![DMFX system block diagram](http://1.bp.blogspot.com/-9mwKIzDR3U4/VZPlYjOPSRI/AAAAAAAAK8g/TJlJFEwXK0U/s640/DMFX-1_block%2Bdiagram.png)
+
 A **stand-alone** unit: just plug your guitar, your headphones and configure your desired effect easily via the navigator and LCD menus.
 
 **Stereo** effects like reverb or speaker rotating effects like leslie can be emulated thanks to the dual mono and stereo outputs.
@@ -58,5 +61,3 @@ DMFX-1 is **compact**: Main board + mezzanine board can be packed on a 148 mm x 
 ![](http://3.bp.blogspot.com/-NyOlCXT0ePE/VaqINfb-65I/AAAAAAAAK9M/VeiXB1yOGDk/s640/DMFX1.1-boundbox4.PNG)
 ![](http://1.bp.blogspot.com/-J2NsegzLfAI/VaqQTgI188I/AAAAAAAAK9o/klAz0f1YEdU/s640/g3096.png)
 ![](http://2.bp.blogspot.com/-D4DFr0-4Dl8/VaqQnYZBEjI/AAAAAAAAK9s/sfP7klxKoUg/s640/g3046.png)
-
-![DMFX system block diagram](http://1.bp.blogspot.com/-9mwKIzDR3U4/VZPlYjOPSRI/AAAAAAAAK8g/TJlJFEwXK0U/s640/DMFX-1_block%2Bdiagram.png)
